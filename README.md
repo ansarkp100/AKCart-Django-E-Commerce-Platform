@@ -1,0 +1,1 @@
+# AKCart-Django-E-Commerce-Platform
